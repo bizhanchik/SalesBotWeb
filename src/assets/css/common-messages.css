@@ -1,0 +1,182 @@
+
+/* Chat Styles */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 535px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+  padding-bottom: 10px;
+}
+
+.message {
+    margin-bottom: 15px;
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-input-area {
+  position: sticky;
+  bottom: 10px;
+  background: white; 
+  padding-bottom:  -webkit-fill-available;
+}
+
+.chat-input-area button,
+.chat-input-area input {
+  padding-bottom:  -webkit-fill-available;
+}
+.user-message {
+    background-color: #000000;
+    color: white;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.bot-message {
+    background-color: #e9ecef;
+    color: #212529;
+    align-self: flex-start;
+    position: relative;
+}
+
+.info-message {
+    padding: 0 15px;
+    color: #757575;
+    align-self: center;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+
+.message-input {
+    display: flex;
+    padding: 10px;
+    background-color: white;
+    border-top: 1px solid #dee2e6;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.message-input input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #f1f3f5;
+}
+
+.message-input button {
+    border: none;
+    background-color: transparent;
+    color: #000000;
+    padding: 0 10px;
+    cursor: pointer;
+}
+
+.message-content {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.flag-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.response-time {
+    font-size: 12px;
+    color: #6c757d;
+    margin-top: 5px;
+    align-self: flex-end;
+}
+
+
+.bot-message:hover .flag-container {
+    opacity: 1;
+}
+
+.flag-button {
+    background: none;
+    border: none;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 5px;
+    font-size: 0.9em;
+    transition: color 0.2s ease;
+}
+
+.flag-button:hover {
+    color: #dc3545;
+}
+
+/* Status popup styles */
+.status-popup {
+    position: absolute;
+    z-index: 1000;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    width: 250px;
+}
+
+.status-popup-content {
+    padding: 15px;
+}
+
+.status-popup h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #212529;
+}
+
+.radio-option {
+    margin-bottom: 10px;
+}
+
+.popup-buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.status-update-confirmation {
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #28a745;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    animation: fadeOut 2s ease-in-out forwards;
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+    }
+
+    70% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
