@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+*.glb
+*.abc
+src/assets/models/
+src/assets/img/video_temp/
+public/models/
